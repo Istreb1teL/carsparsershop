@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMarket | Автомобили из Кореи</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>AUTO<span>MARKET</span></h1>
+            </div>
+            <div class="stats">
+                <div class="stat-item" id="carCount">Загрузка...</div>
+                <button class="refresh-btn" id="refreshBtn">⟳ Обновить</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Автомобили с пробегом из Кореи</h2>
+        <p>Проверенные автомобили с полной историей. Доставка в любую точку мира</p>
+    </section>
+
+    <div class="filters-section">
+        <div class="filters">
+            <input type="text" id="searchInput" placeholder="Поиск по марке или модели..." class="search-input">
+            <select id="sortSelect" class="sort-select">
+                <option value="default">По умолчанию</option>
+                <option value="price_asc">Цена: от дешевых к дорогим</option>
+                <option value="price_desc">Цена: от дорогих к дешевым</option>
+                <option value="year_desc">Новинки сначала</option>
+                <option value="mileage_asc">Пробег: сначала меньше</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="cars-container">
+        <div class="cars-grid" id="carsGrid">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Загрузка автомобилей...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 AutoMarket | Данные обновляются ежедневно из ENCAR</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
